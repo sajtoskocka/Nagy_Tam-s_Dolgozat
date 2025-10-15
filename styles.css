@@ -1,11 +1,9 @@
-*{
-    max-width: 1100px;
-    margin: auto;
-}
+
 
 h1{
     margin: 0;
-    padding: 0;
+    padding: 0 25px;
+    
 }
 
 main{
@@ -24,19 +22,19 @@ main{
 }
 
 header{
-    color: rgb(rgb(7, 104, 28));
+    color:rgb(6, 70, 20);
     background-color: white;
     font-size: large;
-    padding: 10;
-    margin: 10;
+    padding: 10px;
+    margin: 10px;
     grid-area: h;
 }
 
 nav{
-    background-color: rgb(rgb(7, 104, 28)) ;
+    background-color: rgb(6, 70, 20) ;
     grid-area: n;
-    padding: 10px;
-    margin: 10px;
+    padding: 15px;
+    margin: 15px;
 }
 
 nav a{
@@ -58,5 +56,77 @@ a:hover{
 
 img{
     width: 100%;
+    border: 1px solid gray;
+    padding: 2px;
+    border-radius: 1px;
+}
+
+article{
+    background-color: white;
+    grid-area: ar;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    padding: 10px;
+    margin: 10px;
+}
+
+footer{
+    background-color: white;
+    padding: 10px;
+    margin: 10px;
+    grid-area: f;
+    text-align: center;
+    color: rgb(6, 70, 20)  ;
+}
+
+aside{
+    background-color: white;
+    grid-area: a;
+    padding: 10px;
+    margin: 10px;
+}
+
+div{
+    background-color: white;
+    border: 2px solid gray;
+    width: 100%;
+}
+
+div h2{
+    border: 5px;
+    color:rgb(6, 70, 20)  ;
+    border-radius: 5px;
+    background-color: gray;
+}
+
+
+
+@media screen and (max-width: 500px) {
+    main{
+        display: grid;
+        grid-template-columns: 1fr;
+        grid-template-areas:   
+        "h"
+        "n"
+        "ar"
+        "a"
+        "f"
+        ;
+    }
+
+    article{
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 10px;
+        text-align: center;
+    }
+
+    nav{
+        display:grid;
+        grid-template-columns: 1fr;
+    }
+    nav a{
+        text-align: left;
+    }
 }
     
